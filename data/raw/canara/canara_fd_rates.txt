@@ -3,25 +3,25 @@ DOCUMENT_ID: canara_fd_rates
 BANK: CANARA
 CATEGORY: DEPOSIT
 SOURCE_TYPE: PRODUCT_PAGE
-DATE: 2026-12-07
+DATE: 2026-12-08
 ===
 Canara Bank Fixed Deposit Interest Rates (below Rs. 3 crore)
 
 <!--AUTO:START-->
-Effective 2 November 2026 (callable deposits), General Public range:
-3.00% to 6.75% p.a. across tenors from 7 days to 10 years. Senior
-citizens: 3.00% to 6.90% p.a. across the same tenor range (roughly a
+Effective 9 December 2026 (callable deposits), General Public range:
+3.00% to 6.95% p.a. across tenors from 7 days to 10 years. Senior
+citizens: 3.00% to 7.10% p.a. across the same tenor range (roughly a
 0.50% premium on most tenors, as per the bank's general senior-citizen
 policy).
 
 Selected specific tenors reported:
 - 7-45 days: 3.00% (general public)
 - 46-90 days: 4.00% (general public)
-- 1 year: 6.40% (general public)
+- 1 year: 6.60% (general public)
 
 Special-Tenor Deposits:
 - 444 Days Deposit and 555 Days Deposit — special-tenor schemes with
-  their own rates; the 555-day scheme offers 6.85% p.a. for senior
+  their own rates; the 555-day scheme offers 7.05% p.a. for senior
   citizens, with an additional 0.60% for super senior citizens.
 <!--AUTO:END-->
 
